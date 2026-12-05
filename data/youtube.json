@@ -1,30 +1,6 @@
 {
-  "updated": "2026-12-04T20:23:06.155356+00:00",
+  "updated": "2026-12-05T06:19:30.085709+00:00",
   "videos": [
-    {
-      "id": "0d_So4gVaOY",
-      "title": "Love Pakistani Dramas? Discover Qissa! \ud83d\udcf1 | Pakistani Drama Serials #shorts",
-      "url": "https://www.youtube.com/watch?v=0d_So4gVaOY",
-      "thumbnail": "https://i.ytimg.com/vi/0d_So4gVaOY/hqdefault.jpg",
-      "views": 1,
-      "published": "2026-12-02T14:16:59+00:00"
-    },
-    {
-      "id": "41KzxrOlvhM",
-      "title": "Qissa \u2013 Pakistani Drama Serials | Discover, Save &amp; Watch Your Favourite Dramas!",
-      "url": "https://www.youtube.com/watch?v=41KzxrOlvhM",
-      "thumbnail": "https://i.ytimg.com/vi/41KzxrOlvhM/hqdefault.jpg",
-      "views": 3,
-      "published": "2026-12-01T06:11:50+00:00"
-    },
-    {
-      "id": "ZjIsPqDLkfk",
-      "title": "Qissa \u2013 Pakistani Dramas, All in One Place  Official App Promo",
-      "url": "https://www.youtube.com/watch?v=ZjIsPqDLkfk",
-      "thumbnail": "https://i.ytimg.com/vi/ZjIsPqDLkfk/hqdefault.jpg",
-      "views": 17,
-      "published": "2026-11-22T14:35:36+00:00"
-    },
     {
       "id": "xgkaJdaSFlc",
       "title": "SanTra Explained | Enterprise Sanctions Screening Platform for Banks | FastAPI, Next.js, PostgreSQL",
@@ -48,6 +24,30 @@
       "thumbnail": "https://i.ytimg.com/vi/rQp_bradgk0/hqdefault.jpg",
       "views": 38,
       "published": "2026-07-09T11:03:07+00:00"
+    },
+    {
+      "id": "YEFk32TqeVc",
+      "title": "The Only Calculator You\u2019ll Ever Need! \ud83d\ude80 | CalcNest App Teaser",
+      "url": "https://www.youtube.com/watch?v=YEFk32TqeVc",
+      "thumbnail": "https://i.ytimg.com/vi/YEFk32TqeVc/hqdefault.jpg",
+      "views": 29,
+      "published": "2026-07-08T08:06:53+00:00"
+    },
+    {
+      "id": "VsEZQ256sw4",
+      "title": "Flutter Gesture System Explained in Bangla | Pointers vs Gestures",
+      "url": "https://www.youtube.com/watch?v=VsEZQ256sw4",
+      "thumbnail": "https://i.ytimg.com/vi/VsEZQ256sw4/hqdefault.jpg",
+      "views": 54,
+      "published": "2026-07-07T11:21:38+00:00"
+    },
+    {
+      "id": "3DDdReojHME",
+      "title": "I Built a Full Canada base Immigration Website with AI Chatbot | Laravel CMS Admin Panel | Live Demo",
+      "url": "https://www.youtube.com/watch?v=3DDdReojHME",
+      "thumbnail": "https://i.ytimg.com/vi/3DDdReojHME/hqdefault.jpg",
+      "views": 61,
+      "published": "2026-07-01T05:26:45+00:00"
     }
   ]
 }
